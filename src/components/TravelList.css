@@ -1,0 +1,41 @@
+.travels {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.travel-item {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin: 20px;
+    padding: 20px;
+
+    gap: 20px;
+
+    border: 1px solid black;
+}
+
+.travel-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.travel-item_img {
+    max-width: 500px;
+}
+
+.travel-item_destination {
+    margin-top: 0;
+}
+
+.travel-item_description {
+    margin-top: 0;
+}
+
+.travel-item_price {
+    margin-top: 0;
+}
