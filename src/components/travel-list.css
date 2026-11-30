@@ -1,0 +1,87 @@
+.main-container{
+    display: flex;
+    justify-content: space-around;
+}
+
+.travel-card{
+    border: solid 1px black;
+    margin-top: 20px;
+    display: flex;
+    padding: 20px 10px;
+    width: 700px;
+}
+
+.destination, .description, .price {
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+.label-container{
+    margin-top: 10px;
+    display: flex;
+}
+
+.buttons-container{
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+} 
+
+label{
+    background-color: rgb(78, 78, 214);
+    color: white;
+    font-weight: 500;
+    border-radius: 5px;
+    padding: 5px 10px;
+    margin-right: 10px;
+}
+
+.great-deal{
+    background-color: rgb(21, 212, 78);
+    color: rgb(29, 28, 28);
+    font-weight: 500;
+    border-radius: 5px;
+    padding: 5px 10px;
+    margin-right: 10px;
+}
+
+.delete-btn{
+    padding: 10px 10px;
+    font-weight: 700;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(214, 208, 208);
+}
+
+.favorite-btn{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(214, 208, 208);
+}
+
+.travel-image{
+    width: 300px;
+    height: 250px;
+}
+
+.favorite-image{
+    width: 250px;
+    height: 100px;
+}
+
+.favorite-card{
+    border: solid 1px black;
+    width: 250px;
+    height: 200px;
+    margin-bottom: 10px;
+}
+
+.card-info{
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    margin-left: 10px;
+    
+}
