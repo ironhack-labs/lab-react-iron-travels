@@ -18,10 +18,7 @@
 }
 
 .travel-content {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: flex-start;
+    text-align: left;
 }
 
 .travel-item_img {
@@ -38,4 +35,19 @@
 
 .travel-item_price {
     margin-top: 0;
+}
+
+.travel-item_label {
+    display: inline-block;
+    margin-right: 10px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: #366BCA;
+    color: white;
+    font-weight: 700;
+}
+
+.great-deal {
+    background-color: #77BC77;
+    color: black;
 }
