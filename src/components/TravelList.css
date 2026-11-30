@@ -1,0 +1,65 @@
+.travels {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.travel-item {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin: 20px;
+    padding: 20px;
+
+    gap: 20px;
+
+    border: 1px solid black;
+}
+
+.btn-remove {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+}
+
+.travel-content {
+    text-align: left;
+}
+
+.travel-item_img {
+    max-width: 500px;
+}
+
+.travel-item_destination {
+    margin-top: 0;
+}
+
+.travel-item_description {
+    margin-top: 0;
+}
+
+.travel-item_price {
+    margin-top: 0;
+}
+
+.travel-item_label {
+    display: inline-block;
+    margin-right: 10px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: #366BCA;
+    color: white;
+    font-weight: 700;
+}
+
+.great-deal {
+    background-color: #77BC77;
+    color: black;
+}
