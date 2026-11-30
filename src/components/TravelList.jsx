@@ -6,6 +6,10 @@ import "./TravelList.css"
 function TravelList() {
     
     const [travels, setTravels] = useState(travelPlansData)
+
+    const handleDelete = (id) => {
+        setTravels(travels.filter((travel) => travel.id !== id))
+    }
     
     return (
         <ul className="travels">
@@ -13,6 +17,7 @@ function TravelList() {
         {travels.map((travel) => (
 
             <li key={travel.id} className="travel-item">
+                <button className="btn-remove" onClick={() => handleDelete(travel.id)}>🗑️</button>
                 <img src={travel.image} alt={travel.destination} className="travel-item_img" />
                 <div className="travel-content">
                     <h2 className="travel-item_destination">{travel.destination}</h2>
