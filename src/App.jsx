@@ -1,4 +1,6 @@
 import logo from "./assets/logo.png";
+import travelPlansData from "./assets/travel-plans.json";
+import TravelList from "./components/travelList";
 import "./App.css";
 
 function App() {
@@ -7,11 +9,12 @@ function App() {
       <div>
         <img src={logo} className="logo" alt="App logo" />
       </div>
-      <h1 className="text-iron">Iron Travels</h1>
-      <h3 className="text-iron">Tailored Travel Plans for Ironhackers</h3>
-
-      {/* RENDER YOUR LIST COMPONENT HERE */}
-      
+				
+				<h1 className="text-iron">Iron Travels</h1>
+				<h3 className="text-iron">Tailored Travel Plans for Ironhackers</h3>
+			
+			<TravelList />
+			 
     </>
   );
 }

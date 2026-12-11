@@ -36,3 +36,81 @@
 .text-iron {
   color: #0a035a;
 }
+
+.travels {
+	display: flex;
+	flex-direction: column;
+
+	align-items: center;
+
+	padding: 0;
+	margin: 0;
+}
+
+.travelCard {
+	display: flex;
+	
+	width: 750px;
+	height: 250px;
+
+	border: 1px solid black;
+	padding: 20px 10px;
+	margin: 20px;
+}
+
+.travelImages {
+	width: 375px;
+	height: 250px;
+
+	margin-left: 15px;
+}
+
+.travelInfo {
+	display: flex;
+	flex-direction: column;
+
+	align-items: flex-start;
+	text-align: left;
+
+	margin-left: 20px;
+
+	color: #213548;
+}
+
+.travelLabels {
+	display: flex;
+	flex-direction: row;
+	
+	gap: 5px;
+}
+
+.premium,
+.allInclusive {
+	background-color: #366bca;
+	color: white;
+
+	border-radius: 5px;
+	padding: 2.5px 5px;
+}
+
+.greatDeal {
+	background-color: #77bc77;
+	color: black;
+
+	border-radius: 5px;
+	padding: 2.5px 5px;
+}
+
+.deleteButton {
+	width: fit-content;
+
+	padding-top: 57.5px;
+}
+
+.button {
+	background-color: #aba9ab;
+	color: black;
+
+	border-radius: 5px;
+	padding: 10px 10px;
+}
