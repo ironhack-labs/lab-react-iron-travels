@@ -36,3 +36,12 @@
 .text-iron {
   color: #0a035a;
 }
+
+.label {
+  background-color: #5f0152;
+  color: white;
+  padding: 4px 10px;
+  margin-right: 8px;
+  border-radius: 6px;
+  font-size: 14px;
+}
