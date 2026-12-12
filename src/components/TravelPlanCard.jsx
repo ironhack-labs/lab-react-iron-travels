@@ -2,7 +2,9 @@ function TravelPlanCard({ plan, onDelete }) {
   return (
     <div>
       <img src={plan.image} alt={plan.destination} width="250" />
-      <h3>{plan.destination} ({plan.days} days)</h3>
+      <h3>
+        {plan.destination} ({plan.days} days)
+      </h3>
       <p>{plan.description}</p>
       <p>
         <strong>Price:</strong> {plan.totalCost} €
