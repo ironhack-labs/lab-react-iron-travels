@@ -36,3 +36,57 @@
 .text-iron {
   color: #0a035a;
 }
+
+ul {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.card {
+  display: flex;
+  gap: 12px;
+  border: 1px solid black;
+  border-radius: 4px;
+  padding: 16px;
+  margin-bottom: 12px;
+  text-align: left; 
+}
+
+.card img {
+  width: 210px;
+  height: 150px;
+  object-fit: cover;
+}
+
+:root {
+  color-scheme: light;
+  background-color: white;
+  color: #213547;
+}
+
+.label {
+  display: inline-block;
+  padding: 4px 8px;
+  margin-right: 8px;
+  border-radius: 4px;
+  color: white;
+  font-size: 12px;
+}
+
+.great {background-color: green;}
+.premium {background-color: rgb(0, 89, 255);}
+.inclusive {background-color: rgb(0, 89, 255);}
+
+.card .delete-btn {
+  display: block;
+  margin-top: 12px;
+  padding: 4px 12px;
+  font-size: 12px;
+  background-color: gray;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
