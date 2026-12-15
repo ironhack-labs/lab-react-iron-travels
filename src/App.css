@@ -36,3 +36,53 @@
 .text-iron {
   color: #0a035a;
 }
+.card {
+  border: solid black 1px;
+  margin: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 1rem;
+}
+
+.image-column img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  box-sizing: border-box;
+}
+
+.text-column {
+  text-align: left;
+  padding-left: 1rem;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.liked-card {
+  border: solid black 1px;
+}
+.liked-card img {
+  max-width: 100%;
+}
+
+.blue-card {
+  background-color: blue;
+  color: white;
+  padding: 2px 5px;
+  border-radius: 5px;
+  margin-right: 1rem;
+}
+
+.green-card {
+  background-color: rgb(20, 184, 47);
+  padding: 2px 5px;
+  border-radius: 5px;
+  margin-right: 1rem;
+}
+
+.buttons-card {
+  display: flex;
+  justify-content: space-between;
+  margin-top: auto;
+}
