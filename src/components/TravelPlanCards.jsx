@@ -1,39 +1,57 @@
-function TravelPlanCard({plan, onDelete, onFavorite}) {
+import { useState } from "react";
 
+const colors = ["purple", "blue", "green", "yellow", "orange", "red"];
 
-    return (
-      <div>
-            <img src={plan.image} alt={plan.destination} />
+function TravelPlanCard({
+  plan,
+  onDelete,
+  onFavorite,
+  isFavorite,
+  isFavoriteList
+}) {
+  const [colorIndex, setColorIndex] = useState(0);
 
-            <h2>{plan.destination}</h2> 
+  function handleFavorite() {
+    onFavorite(plan);
+    setColorIndex((colorIndex + 1) % colors.length);
+  }
 
-            {plan.totalCost <= 350 && (
-                <span>Great Deal</span>
-                )}
-                
-            {plan.totalCost >= 1500 && (
-                <span>Premium</span>
-                )}
+  return (
+    <div className="travel-card">
+      <img src={plan.image} alt={plan.destination} />
 
-            {plan.allInclusive && (
-                <span>All Inclusive</span>
-                )}
+      <h2>{plan.destination}</h2>
 
-            <p>{plan.description}</p>
+      {plan.totalCost <= 350 && <span>Great Deal</span>}
+      {plan.totalCost >= 1500 && <span>Premium </span>}
+      {plan.allInclusive && <span>All Inclusive</span>}
 
-            <p>{plan.days} days</p>
+      <p>{plan.description}</p>
 
-            <p>€{plan.totalCost}</p>
+      <p>{plan.days} days</p>
 
-            <button onClick={() => onDelete(plan.id)}>
-                Delete
+      <p>€{plan.totalCost}</p>
+
+      {!isFavoriteList && (
+        <>
+          <button className="delete-btn" onClick={() => onDelete(plan.id)}>
+            Delete
+          </button>
+
+          {isFavorite ? (
+            <button disabled>❤️</button>
+          ) : (
+            <button
+              onClick={handleFavorite}
+              style={{ backgroundColor: colors[colorIndex] }}
+            >
+              ♡
             </button>
-            
-            <button onClick={() => onFavorite(plan)}>
-                ♡
-            </button>
-          </div>
-    )
+          )}
+        </>
+      )}
+    </div>
+  );
 }
 
 export default TravelPlanCard;

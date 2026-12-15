@@ -1,3 +1,7 @@
+.app {
+  padding: 0;
+  margin: 0;
+}
 #root {
   width: 100%;
   margin: 0 auto;
@@ -35,4 +39,48 @@
 
 .text-iron {
   color: #0a035a;
+}
+
+.travel-layout {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 30px;
+}
+
+.travel-list {
+  flex: 3;
+}
+
+.favorites-list {
+  flex: 1;
+  background-color: lightgray;
+  padding: 20px;
+  border-radius: 10px;
+  align-items; flex-start;
+}
+
+.travel-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  margin: 0 auto;
+}
+
+.travel-card {
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px solid lightgray;
+  border-radius: 10px;
+  background-color: burlywood;
+}
+
+.favorites-list .travel-card img {
+  height: 120px;
+}
+
+.delete-btn {
+  background-color: bisque;
 }
