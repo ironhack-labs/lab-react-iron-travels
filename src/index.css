@@ -66,3 +66,154 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+/* ---------- Layout ---------- */
+
+.TravelPage {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 36px;
+  width: 100%;
+}
+
+.TravelList {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* ---------- Travel cards ---------- */
+
+.travel-card {
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  width: 603px;
+  padding: 20px;
+  border: 1px solid #000;
+  border-radius: 4px;
+  text-align: left;
+  background-color: #ffffff;
+  color: #213547;
+}
+
+.travel-card img {
+  width: 280px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.travel-details {
+  flex: 1;
+  padding-right: 16px;
+}
+
+.travel-details h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.25rem;
+}
+
+.travel-details .description {
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+.labels {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.label {
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.deal {
+  background-color: #77bc65;
+  color: #000000;
+}
+
+.premium,
+.inclusive {
+  background-color: #3665b0;
+  color: #ffffff;
+}
+
+/* ---------- Buttons ---------- */
+
+.card-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+}
+
+.delete-btn {
+  padding: 6px 14px;
+  background-color: #b5b5b5;
+  color: #000000;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.delete-btn:hover {
+  background-color: #9e9e9e;
+}
+
+.fav-btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  background-color: #b0b0b0; /* default grey, overridden inline after a click */
+  color: #000000;
+}
+
+/* ---------- Favorites ---------- */
+
+.Favorites {
+  width: 243px;
+  margin-top: 20px;
+}
+
+.Favorites h2 {
+  margin: 0 0 16px;
+  text-align: center;
+  color: #0b1250;
+}
+
+.favorite-card {
+  margin-bottom: 16px;
+  border: 1px solid #000;
+  border-radius: 4px;
+  overflow: hidden;
+  text-align: center;
+  background-color: #ffffff;
+  color: #213547;
+}
+
+.favorite-card img {
+  display: block;
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+}
+
+.favorite-card h3 {
+  margin: 12px 0 8px;
+  font-size: 0.85rem;
+}
+
+.favorite-card p {
+  margin: 0 0 16px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
