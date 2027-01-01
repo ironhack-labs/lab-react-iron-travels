@@ -36,3 +36,61 @@
 .text-iron {
   color: #0a035a;
 }
+
+.travel-card {
+  display: flex;
+  flex-direction: row;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 40px auto;
+  text-align: left;
+  max-width: 1000px;
+}
+
+.travel-image img {
+  width: 80%;
+}
+
+.travel-image {
+  flex: 1;
+}
+
+.travel-details {
+  flex: 1;
+}
+
+.great-deal{
+  background-color: green; 
+  border-radius: 4px; 
+  color: white; 
+  margin-right: 8px;
+   padding: 4px 8px;
+}
+.travel-tags { 
+  background-color: blue; 
+  border-radius: 4px; 
+  color: white; 
+  margin-right: 8px;
+  padding: 4px 8px;
+  
+}
+
+.travel-inclusive {
+  background-color: blue; 
+  border-radius: 4px; 
+  color: white; 
+    padding: 4px 8px;
+}
+.travel-inclusive:empty {
+  display: none;
+}
+
+.travel-tags:empty {
+  display: none;
+}
+
+.travel-details button {
+  display: block; 
+  margin-top: 16px; 
+}
