@@ -33,6 +33,13 @@ export default function TravelList() {
               <span className="travel-inclusive">
                 {item.allInclusive ? "All Inclusive" : null}
               </span>
+              <button
+                onClick={() =>
+                  setTrip(trip.filter((travel) => item.id !== travel.id))
+                }
+              >
+                Remove
+              </button>
             </div>
           </div>
         );

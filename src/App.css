@@ -89,3 +89,8 @@
 .travel-tags:empty {
   display: none;
 }
+
+.travel-details button {
+  display: block; 
+  margin-top: 16px; 
+}
