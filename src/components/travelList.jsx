@@ -3,23 +3,36 @@ import travelPlansData from "../assets/travel-plans.json";
 import { useState } from "react";
 
 export default function TravelList() {
-  const [travelPlans, setTravelPlans] = useState(travelPlansData);
+  const [trip, setTrip] = useState(travelPlansData);
 
   return (
     <div>
-      {travelPlans.map((travelPlan) => {
+      {trip.map((item) => {
         return (
-          <div className="travel-card" key={travelPlan.id}>
+          <div className="travel-card" key={item.id}>
             <div className="travel-image">
-              <img src={travelPlan.image} alt={travelPlan.destination} />
+              <img src={item.image} alt={item.destination} />
             </div>
 
             <div className="travel-details">
               <h2>
-                {travelPlan.destination}, {travelPlan.days}(Days)
+                {item.destination}, {item.days}(Days)
               </h2>
-              <p>{travelPlan.description}</p>
-              <p>Price {travelPlan.totalCost} €</p>
+              <p>{item.description}</p>
+              <p>Price {item.totalCost} €</p>
+
+              <span
+                className={item.totalCost <= 350 ? "great-deal" : "travel-tags"}
+              >
+                {item.totalCost <= 350
+                  ? "Great Deal"
+                  : item.totalCost >= 1500
+                    ? "Premium"
+                    : null}
+              </span>
+              <span className="travel-inclusive">
+                {item.allInclusive ? "All Inclusive" : null}
+              </span>
             </div>
           </div>
         );

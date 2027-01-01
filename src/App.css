@@ -50,13 +50,42 @@
 
 .travel-image img {
   width: 80%;
-} 
+}
 
 .travel-image {
   flex: 1;
 }
 
 .travel-details {
-  flex: 1; 
+  flex: 1;
+}
+
+.great-deal{
+  background-color: green; 
+  border-radius: 4px; 
+  color: white; 
+  margin-right: 8px;
+   padding: 4px 8px;
+}
+.travel-tags { 
+  background-color: blue; 
+  border-radius: 4px; 
+  color: white; 
+  margin-right: 8px;
+  padding: 4px 8px;
   
+}
+
+.travel-inclusive {
+  background-color: blue; 
+  border-radius: 4px; 
+  color: white; 
+    padding: 4px 8px;
+}
+.travel-inclusive:empty {
+  display: none;
+}
+
+.travel-tags:empty {
+  display: none;
 }
