@@ -36,3 +36,27 @@
 .text-iron {
   color: #0a035a;
 }
+
+.travel-card {
+  display: flex;
+  flex-direction: row;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 40px auto;
+  text-align: left;
+  max-width: 1000px;
+}
+
+.travel-image img {
+  width: 80%;
+} 
+
+.travel-image {
+  flex: 1;
+}
+
+.travel-details {
+  flex: 1; 
+  
+}
