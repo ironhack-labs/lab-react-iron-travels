@@ -35,4 +35,83 @@
 
 .text-iron {
   color: #0a035a;
+
+
+}
+.infobox {
+
+  display: flex;
+  justify-content:start;
+  border: 1px solid black;
+  padding: 20px;
+  margin-top: 10;
+  gap: 8px;
+
+  
+}
+.imgbox img {
+
+  width: 100%;
+}
+.imgbox {
+width: 50%;
+}
+.body{
+  
+  margin-top: 0.50%;
+text-align: left;
+}
+.title {
+
+  font-weight: bold;
+}
+
+.days {
+
+  font-weight: bold;
+}
+.description {
+
+  font-style: italic;
+}
+.price {
+
+  font-weight: bold;
+
+}
+
+.premium {
+  background-color: rgb(79, 79, 229);
+  padding: 4px 10px;
+  display: inline-block;
+  color: white;
+  border-radius: 4px;
+  margin-bottom: 5%;
+  margin-right: 5%;
+
+}
+
+.allinclusive {
+ background-color: rgb(79, 79, 229);
+  padding: 4px 10px;
+  display: inline-block;
+  color: white;
+  border-radius: 4px;
+  margin-bottom: 5%;
+margin-right: 5%;
+
+}
+
+.greatdeal {
+
+   background-color:rgb(48, 139, 48);
+  padding: 4px 10px;
+  display: inline-block;
+  color:black;
+  border-radius: 4px;
+  margin-bottom: 5%;
+margin-right: 5%;
+}
+.btn-delete {
+  margin-top: 10%;
 }
